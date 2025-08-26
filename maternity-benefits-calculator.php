@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Расчёт декретных пособий
  * Description: Калькулятор для расчёта декретных пособий согласно российскому законодательству
- * Plugin URI: https://yoursite.com/
+ * Plugin URI: https://github.com/RobertoBennett/maternity-benefits-calculator
  * Version: 1.0
  * Author: Robert Bennett
  * Text Domain: Calculation of maternity benefits
@@ -143,4 +143,5 @@ class MaternityBenefitsCalculator {
 }
 
 // Инициализация плагина
+
 new MaternityBenefitsCalculator();
